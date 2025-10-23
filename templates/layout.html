@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>{{ title or "Dog Registration System" }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="https://unpkg.com/html5-qrcode" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🐶 Dog Registration System</h1>
+    <nav>
+      <a href="{{ url_for('index') }}">Home</a>
+      <a href="{{ url_for('register') }}">Register Dog</a>
+      <a href="{{ url_for('scan') }}">Scan QR</a>
+    </nav>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer><small>© 2025 Dog System</small></footer>
+</body>
+</html>

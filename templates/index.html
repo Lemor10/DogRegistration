@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+{% block content %}
+<h2>Registered Dogs</h2>
+<ul>
+  {% for dog in dogs %}
+    <li>
+      <strong>{{ dog.name }}</strong> - {{ dog.breed }}
+      <a href="/dog/{{ dog.id }}">View</a>
+    </li>
+  {% else %}
+    <li>No dogs registered yet.</li>
+  {% endfor %}
+</ul>
+{% endblock %}
